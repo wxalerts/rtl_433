@@ -1,7 +1,21 @@
 # https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
 # https://docs.github.com/en/actions/reference/runners/github-hosted-runners
 name: Build Analyze Check
-on: [push, pull_request]
+on:
+  push:
+    paths-ignore:
+      - '**/*.md'
+      - 'docs/**'
+      - 'scripts/review/**'
+      - 'scripts/pr-review.mjs'
+      - '.github/workflows/review.yml'
+  pull_request:
+    paths-ignore:
+      - '**/*.md'
+      - 'docs/**'
+      - 'scripts/review/**'
+      - 'scripts/pr-review.mjs'
+      - '.github/workflows/review.yml'
 jobs:
   macos_check_job:
     strategy:
