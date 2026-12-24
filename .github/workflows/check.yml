@@ -9,6 +9,7 @@ on:
       - 'scripts/review/**'
       - 'scripts/pr-review.mjs'
       - '.github/workflows/review.yml'
+      - '.github/workflows/check.yml'
   pull_request:
     paths-ignore:
       - '**/*.md'
@@ -16,6 +17,7 @@ on:
       - 'scripts/review/**'
       - 'scripts/pr-review.mjs'
       - '.github/workflows/review.yml'
+      - '.github/workflows/check.yml'
 jobs:
   macos_check_job:
     strategy:
