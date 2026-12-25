@@ -1,0 +1,83 @@
+[
+ {
+  "id": 914,
+  "name": "bug",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d73a4a",
+  "description": "Something isn't working",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/914"
+ },
+ {
+  "id": 915,
+  "name": "documentation",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "0075ca",
+  "description": "Improvements or additions to documentation",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/915"
+ },
+ {
+  "id": 916,
+  "name": "duplicate",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "cfd3d7",
+  "description": "This issue or pull request already exists",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/916"
+ },
+ {
+  "id": 917,
+  "name": "enhancement",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "a2eeef",
+  "description": "New feature or request",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/917"
+ },
+ {
+  "id": 918,
+  "name": "good first issue",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "7057ff",
+  "description": "Good for newcomers",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/918"
+ },
+ {
+  "id": 919,
+  "name": "help wanted",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "008672",
+  "description": "Extra attention is needed",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/919"
+ },
+ {
+  "id": 920,
+  "name": "invalid",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "e4e669",
+  "description": "This doesn't seem right",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/920"
+ },
+ {
+  "id": 921,
+  "name": "question",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d876e3",
+  "description": "Further information is requested",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/921"
+ },
+ {
+  "id": 922,
+  "name": "wontfix",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "ffffff",
+  "description": "This will not be worked on",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/rtl_433/labels/922"
+ }
+]
